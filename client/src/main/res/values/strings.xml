@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pipi</string>
+    <string name="notification_channel_name">Secure tunnel</string>
+    <string name="notification_listening">Listening for secure connections</string>
+    <string name="notification_active">Secure chat active</string>
+</resources>

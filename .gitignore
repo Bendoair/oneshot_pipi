@@ -1,0 +1,100 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build/
+
+# Local configuration (machine-specific SDK paths, signing)
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+*.ipr
+*.iws
+
+# Kotlin
+.kotlin/
+*.kotlin_module
+
+# NDK / CMake
+.externalNativeBuild/
+.cxx/
+obj/
+
+# Android Profiling
+captures/
+
+# Signing / secrets
+*.jks
+*.keystore
+!debug.keystore
+*.pem
+*.p12
+secrets.properties
+keystore.properties
+
+# OS junk
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs & temp
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+.cache/
+
+# Test / coverage
+*.ec
+coverage/
+.jacoco/
+test-results/
+**/jacoco/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Google Services / Firebase local overrides (keep templates if added)
+google-services.json
+GoogleService-Info.plist
+
+# Misc tooling
+.vscode/
+*.hprof
+.fleet/
+.navigation/
